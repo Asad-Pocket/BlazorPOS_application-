@@ -1,2 +1,2 @@
-# BlazorPOS_application-
+# BlazorPOS_application
 Basic Crud app
